@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="PametniParkingLibrary/PametniParkingLibrary.csproj" />
+  <Project Path="WebApi/WebApi.csproj" />
+</Solution>

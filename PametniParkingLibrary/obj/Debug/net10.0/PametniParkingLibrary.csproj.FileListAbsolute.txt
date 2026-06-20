@@ -1,0 +1,12 @@
+D:\Pametni_Parking_Treci_Deo\PametniParkingLibrary\bin\Debug\net10.0\PametniParkingLibrary.deps.json
+D:\Pametni_Parking_Treci_Deo\PametniParkingLibrary\bin\Debug\net10.0\PametniParkingLibrary.dll
+D:\Pametni_Parking_Treci_Deo\PametniParkingLibrary\bin\Debug\net10.0\PametniParkingLibrary.pdb
+D:\Pametni_Parking_Treci_Deo\PametniParkingLibrary\obj\Debug\net10.0\PametniParkingLibrary.GeneratedMSBuildEditorConfig.editorconfig
+D:\Pametni_Parking_Treci_Deo\PametniParkingLibrary\obj\Debug\net10.0\PametniParkingLibrary.AssemblyInfoInputs.cache
+D:\Pametni_Parking_Treci_Deo\PametniParkingLibrary\obj\Debug\net10.0\PametniParkingLibrary.AssemblyInfo.cs
+D:\Pametni_Parking_Treci_Deo\PametniParkingLibrary\obj\Debug\net10.0\PametniParkingLibrary.csproj.CoreCompileInputs.cache
+D:\Pametni_Parking_Treci_Deo\PametniParkingLibrary\obj\Debug\net10.0\PametniParkingLibrary.dll
+D:\Pametni_Parking_Treci_Deo\PametniParkingLibrary\obj\Debug\net10.0\refint\PametniParkingLibrary.dll
+D:\Pametni_Parking_Treci_Deo\PametniParkingLibrary\obj\Debug\net10.0\PametniParkingLibrary.pdb
+D:\Pametni_Parking_Treci_Deo\PametniParkingLibrary\obj\Debug\net10.0\ref\PametniParkingLibrary.dll
+D:\Pametni_Parking_Treci_Deo\PametniParkingLibrary\obj\Debug\net10.0\PametniParkingLibrary.csproj.AssemblyReference.cache
